@@ -1,0 +1,55 @@
+# Docker 构建排除文件
+
+# Node.js 构建产物（运行时重新构建）
+node_modules/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# 测试与覆盖率
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# IDE 与编辑器
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Git
+.git/
+.gitignore
+
+# 文档与示例（保留 data/ 和 examples/）
+*.md
+!README.md
+notebooks/
+examples/
+
+# 临时文件
+*.log
+*.tmp
+*.temp
+tmp/
+temp/
+logs/
+
+# 运行时数据
+data/*.json
+data/*.html
+!data/params_default.yaml
+!data/params_sensitivity.yaml
+
+# macOS
+.DS_Store
